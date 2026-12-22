@@ -1,0 +1,489 @@
+# TECHPHONE – BỘ KIẾN THỨC RAG HOÀN CHỈNH CHO VOICEBOT TƯ VẤN BÁN ĐIỆN THOẠI
+
+> LƯU Ý CHO NGƯỜI QUẢN TRỊ: Các mục có ghi "giá tham khảo" là số liệu ước lượng để bot có dữ liệu trả lời, cần đối chiếu và cập nhật theo bảng giá thực tế của cửa hàng trước khi đưa vào chạy thật. Các thông tin gốc từ file cũ (địa chỉ, giờ mở cửa, hotline, chính sách, giá các dòng Xiaomi, Oppo, Samsung, iPhone) được giữ nguyên.
+
+---
+
+# PHẦN 1. THÔNG TIN CHUNG VỀ CỬA HÀNG
+
+## 1.1. Giới thiệu
+- Tên cửa hàng: Siêu Thị Di Động TechPhone (còn gọi là Thế Giới Công Nghệ).
+- Địa chỉ: 123 Đường Ba Tháng Hai, Phường 11, Quận 10, Thành phố Hồ Chí Minh.
+- Giờ hoạt động: 08:30 sáng đến 21:30 tối, tất cả các ngày trong tuần, kể cả Thứ Bảy, Chủ Nhật và các ngày lễ, Tết dương lịch. (Lịch nghỉ Tết Nguyên Đán sẽ được thông báo riêng qua hotline.)
+- Hotline hỗ trợ kỹ thuật và mua hàng: 1900 6868.
+- Dịch vụ chính: bán điện thoại thông minh chính hãng Apple, Samsung, Xiaomi, Oppo; phụ kiện công nghệ; thu cũ đổi mới; bảo hành và sửa chữa; trả góp; giao hàng toàn quốc.
+- Cam kết: hàng chính hãng 100%, máy mới nguyên seal, giá minh bạch, bảo hành rõ ràng.
+
+## 1.2. Hỏi đáp nhanh về cửa hàng
+- Hỏi: Cửa hàng ở đâu? → Dạ cửa hàng em ở số 123 đường Ba Tháng Hai, Phường 11, Quận 10, Thành phố Hồ Chí Minh ạ.
+- Hỏi: Mấy giờ mở cửa, mấy giờ đóng cửa? → Dạ cửa hàng mở từ 8 giờ 30 sáng đến 9 giờ 30 tối, tất cả các ngày trong tuần, kể cả cuối tuần và ngày lễ ạ.
+- Hỏi: Chủ nhật có mở không? → Dạ có ạ, bên em mở cửa tất cả các ngày, kể cả Thứ Bảy, Chủ Nhật và ngày lễ.
+- Hỏi: Số điện thoại / hotline là gì? → Dạ hotline là 1900 6868 ạ.
+- Hỏi: Cửa hàng có gửi xe không? → Dạ anh chị có thể gửi xe máy trước cửa hàng, bên em có nhân viên hỗ trợ trông xe. Nếu anh chị đi ô tô, anh chị vui lòng gọi hotline 1900 6868 để em hướng dẫn chỗ đậu thuận tiện nhất ạ. (Quản trị viên: cập nhật lại thông tin gửi xe thực tế.)
+- Hỏi: Gần đây có mốc nào dễ tìm không? → Dạ cửa hàng nằm trên đường Ba Tháng Hai, thuộc Quận 10. Anh chị cứ mở bản đồ tìm "TechPhone 123 Ba Tháng Hai" là ra ạ.
+- Hỏi: Cửa hàng bán những hãng nào? → Dạ bên em bán điện thoại chính hãng Apple, Samsung, Xiaomi và Oppo, cùng phụ kiện công nghệ ạ.
+- Hỏi: Bên em có bán online không? → Dạ có ạ, bên em nhận đặt hàng qua hotline 1900 6868 và giao hàng toàn quốc.
+- Hỏi: Hàng có chính hãng không? → Dạ 100% chính hãng, máy mới nguyên seal, mã VN/A đối với iPhone, bảo hành 12 tháng tại trung tâm bảo hành ủy quyền ạ.
+
+---
+
+# PHẦN 2. SẢN PHẨM APPLE IPHONE CHÍNH HÃNG (VN/A)
+
+## 2.1. Tình trạng và dòng máy kinh doanh
+- Có sẵn các dòng: iPhone 13, iPhone 14 series, iPhone 15 series, iPhone 16 series (gồm bản tiêu chuẩn, Plus, Pro, Pro Max), ngoài ra còn iPhone 11 và iPhone 12 ở phân khúc giá mềm.
+- Tình trạng: máy mới 100%, nguyên seal, chưa kích hoạt, hàng chính hãng mã VN/A.
+- Bảo hành 12 tháng tại các trung tâm bảo hành ủy quyền của Apple.
+- Tồn kho từng màu, từng dung lượng thay đổi theo ngày, nên khi khách muốn mua một phiên bản cụ thể, bot đề nghị khách gọi hotline 1900 6868 hoặc ghé cửa hàng để kiểm tra hàng có sẵn.
+
+## 2.2. Dung lượng bộ nhớ
+- iPhone 13, 14, 15 bản thường và Plus: 128GB, 256GB, 512GB.
+- iPhone 15 Pro, iPhone 16 Pro: 128GB, 256GB, 512GB, 1TB.
+- iPhone 15 Pro Max, iPhone 16 Pro Max: bắt đầu từ 256GB, rồi 512GB và 1TB.
+- iPhone 11 và iPhone 12: bản 64GB là bản phổ biến.
+
+## 2.3. Màu sắc từng dòng
+- iPhone 16 Pro và 16 Pro Max: Titan Sa mạc (Desert Titanium), Titan Tự nhiên, Titan Trắng, Titan Đen.
+- iPhone 16 và 16 Plus: Đen, Trắng, Hồng, Xanh Mòng Két, Xanh Lưu Ly.
+- iPhone 15 Pro và 15 Pro Max: Titan Tự nhiên, Titan Xanh, Titan Trắng, Titan Đen.
+- iPhone 15 và 15 Plus: Hồng pastel, Vàng, Xanh lá, Xanh dương, Đen.
+- iPhone 14 và iPhone 13: Đen (Midnight), Trắng (Starlight), Xanh dương, Đỏ, Tím, Vàng.
+
+## 2.4. Giá tham khảo iPhone (giá khởi điểm theo bản dung lượng thấp nhất)
+Giá có thể thay đổi theo chương trình khuyến mãi từng thời điểm. Bot luôn nói thêm: "Giá tham khảo, anh chị gọi hotline hoặc ghé cửa hàng để có giá chính xác nhất ạ."
+- iPhone 11 (64GB): 10.500.000 VNĐ.
+- iPhone 12 (64GB): 13.990.000 VNĐ.
+- iPhone 13 (128GB): khoảng 15.990.000 VNĐ (giá tham khảo).
+- iPhone 14 (128GB): khoảng 17.990.000 VNĐ (giá tham khảo).
+- iPhone 14 Plus (128GB): khoảng 19.990.000 VNĐ (giá tham khảo).
+- iPhone 15 (128GB): 21.990.000 VNĐ.
+- iPhone 15 Plus (128GB): khoảng 24.990.000 VNĐ (giá tham khảo).
+- iPhone 15 Pro (128GB): khoảng 27.990.000 VNĐ (giá tham khảo).
+- iPhone 15 Pro Max (256GB): 32.990.000 VNĐ.
+- iPhone 16 (128GB): khoảng 22.990.000 VNĐ (giá tham khảo).
+- iPhone 16 Plus (128GB): khoảng 25.990.000 VNĐ (giá tham khảo).
+- iPhone 16 Pro (128GB): khoảng 28.990.000 VNĐ (giá tham khảo).
+- iPhone 16 Pro Max (256GB): khoảng 34.990.000 VNĐ (giá tham khảo).
+- Bản dung lượng cao hơn thường cao hơn bản liền trước khoảng 3 đến 6 triệu đồng tùy dòng máy.
+
+## 2.5. Đặc điểm nổi bật từng dòng iPhone (dùng để tư vấn)
+### iPhone 16 series
+- iPhone 16 và 16 Plus: chip A18, có nút Camera Control để chụp nhanh, nút Action, camera chính 48MP, hỗ trợ Apple Intelligence (tính năng AI của Apple, tùy khu vực và ngôn ngữ). Màn hình 6.1 inch (bản thường) và 6.7 inch (bản Plus).
+- iPhone 16 Pro: chip A18 Pro, màn hình 6.3 inch viền mỏng, khung Titan, camera chính 48MP, camera tele zoom quang 5x, quay video 4K 120fps.
+- iPhone 16 Pro Max: màn hình lớn 6.9 inch, pin lớn nhất dòng iPhone, camera tele zoom quang 5x, phù hợp người cần màn hình rộng và pin trâu.
+### iPhone 15 series
+- iPhone 15 và 15 Plus: cổng sạc USB-C, Dynamic Island, camera chính 48MP, chip A16 Bionic.
+- iPhone 15 Pro: khung Titan nhẹ, chip A17 Pro mạnh khi chơi game, nút Action.
+- iPhone 15 Pro Max: khung viền Titan, camera tele zoom quang 5x, màn hình 6.7 inch.
+### iPhone 14 series
+- iPhone 14 và 14 Plus: chip A15 Bionic, camera 12MP chụp ổn, màn hình OLED, cổng Lightning. Bản Plus pin lâu hơn.
+### iPhone 13
+- Chip A15 Bionic, màn hình OLED 6.1 inch, camera kép, cổng Lightning, giá dễ tiếp cận, hiệu năng vẫn mượt cho nhu cầu hằng ngày.
+### iPhone 11 và 12
+- iPhone 11: màn hình LCD 6.1 inch, camera kép, hợp người cần máy iPhone giá rẻ để nghe gọi, lướt web.
+- iPhone 12: màn hình OLED, hỗ trợ 5G, thiết kế vuông vức, hợp người muốn trải nghiệm iPhone với ngân sách thấp.
+
+## 2.6. Hỏi đáp về iPhone
+- Hỏi: iPhone có hàng sẵn không? → Dạ bên em có sẵn các dòng iPhone 13, 14, 15 và 16 ạ. Anh chị cho em biết dòng máy, dung lượng và màu cụ thể để em hướng dẫn kiểm tra hàng ạ.
+- Hỏi: iPhone bên em là hàng gì, có phải hàng xách tay không? → Dạ toàn bộ iPhone mới bên em là hàng chính hãng mã VN/A, nguyên seal, không phải hàng xách tay ạ.
+- Hỏi: iPhone có bảo hành bao lâu? → Dạ bảo hành chính hãng 12 tháng tại các trung tâm ủy quyền của Apple, và lỗi phần cứng từ nhà sản xuất được đổi mới một đổi một trong 30 ngày đầu ạ.
+- Hỏi: iPhone 15 và iPhone 16 khác nhau gì? → Dạ iPhone 16 mạnh hơn nhờ chip A18, có thêm nút Camera Control, hỗ trợ Apple Intelligence và pin tốt hơn. iPhone 15 giá mềm hơn, vẫn có cổng USB-C, Dynamic Island và camera 48MP, rất đáng mua nếu anh chị muốn tiết kiệm ạ.
+- Hỏi: iPhone Pro khác iPhone thường chỗ nào? → Dạ bản Pro có khung Titan, chip mạnh hơn, màn hình 120Hz mượt hơn, thêm camera tele zoom quang học và quay video chuyên nghiệp hơn ạ.
+- Hỏi: Nên mua iPhone dung lượng bao nhiêu? → Dạ nếu anh chị dùng cơ bản thì 128GB là đủ. Nếu hay chụp ảnh, quay video nhiều thì nên chọn 256GB. Nếu làm sáng tạo nội dung thì nên chọn 512GB trở lên ạ.
+- Hỏi: iPhone có hỗ trợ 2 SIM không? → Dạ iPhone bản VN/A hỗ trợ 1 SIM vật lý và 1 eSIM (hoặc 2 eSIM tùy dòng máy), anh chị dùng được 2 số cùng lúc ạ.
+- Hỏi: Có hỗ trợ 5G không? → Dạ iPhone 12 trở lên đều hỗ trợ 5G ạ. iPhone 11 chỉ hỗ trợ 4G.
+- Hỏi: Có hỗ trợ chuyển dữ liệu từ máy cũ sang không? → Dạ có ạ, nhân viên bên em hỗ trợ chuyển danh bạ, hình ảnh, ứng dụng từ máy cũ sang máy mới miễn phí khi anh chị mua máy tại cửa hàng.
+
+---
+
+# PHẦN 3. ĐIỆN THOẠI SAMSUNG
+
+## 3.1. Dòng máy kinh doanh
+- Galaxy S series: Galaxy S23 FE, Galaxy S24, S24+, S24 Ultra.
+- Galaxy Z series gập: Galaxy Z Fold, Galaxy Z Flip.
+- Galaxy A series tầm trung và giá rẻ: Galaxy A15, A25, A34 5G, A35, A54 5G, A55.
+- Bảo hành 12 tháng chính hãng Samsung, máy mới nguyên seal.
+
+## 3.2. Giá tham khảo và đặc điểm
+- Samsung Galaxy A15: khoảng 4.990.000 VNĐ (giá tham khảo). Màn hình AMOLED, pin lớn, hợp học sinh, người lớn tuổi.
+- Samsung Galaxy A25: khoảng 6.490.000 VNĐ (giá tham khảo). Màn hình Super AMOLED, camera chống rung.
+- Samsung Galaxy A34 5G: 7.200.000 VNĐ. Hỗ trợ 5G, màn hình đẹp, pin ổn.
+- Samsung Galaxy A35: khoảng 8.290.000 VNĐ (giá tham khảo).
+- Samsung Galaxy A54 5G: 9.500.000 VNĐ. Thiết kế cao cấp, camera chống rung quang học OIS.
+- Samsung Galaxy A55: khoảng 10.990.000 VNĐ (giá tham khảo). Khung kim loại, hiệu năng tốt trong tầm giá.
+- Samsung Galaxy S23 FE: 14.990.000 VNĐ. Cận cao cấp, màn hình 120Hz, camera đẹp.
+- Samsung Galaxy S24: khoảng 19.990.000 VNĐ (giá tham khảo). Nhỏ gọn, tích hợp Galaxy AI.
+- Samsung Galaxy S24+: khoảng 24.990.000 VNĐ (giá tham khảo). Màn hình lớn, pin tốt.
+- Samsung Galaxy S24 Ultra: 31.990.000 VNĐ. Tích hợp Galaxy AI thông minh, có bút S-Pen, camera zoom mạnh, khung Titan.
+- Samsung Galaxy Z Flip: gập vỏ sò, thời trang, giá khoảng 17.990.000 VNĐ trở lên (giá tham khảo).
+- Samsung Galaxy Z Fold: gập dạng sách, màn hình lớn như máy tính bảng, giá khoảng 30.000.000 VNĐ trở lên (giá tham khảo).
+
+## 3.3. Hỏi đáp Samsung
+- Hỏi: Samsung nào chụp ảnh đẹp nhất? → Dạ Galaxy S24 Ultra chụp đẹp nhất, zoom xa rất tốt. Nếu tầm giá thấp hơn thì Galaxy S23 FE hoặc A54 5G đều chụp rất ổn ạ.
+- Hỏi: Galaxy AI là gì? → Dạ đó là bộ tính năng AI trên máy Samsung như dịch cuộc gọi trực tiếp, tóm tắt ghi chú, khoanh vùng để tìm kiếm trên màn hình, chỉnh ảnh thông minh ạ.
+- Hỏi: Samsung nào có bút S-Pen? → Dạ Galaxy S24 Ultra có sẵn bút S-Pen ạ.
+- Hỏi: Samsung tầm 7 đến 10 triệu nên mua máy nào? → Dạ anh chị có thể chọn Galaxy A34 5G giá 7 triệu 2 hoặc Galaxy A54 5G giá 9 triệu 5 ạ.
+
+---
+
+# PHẦN 4. ĐIỆN THOẠI XIAOMI
+
+## 4.1. Dòng máy kinh doanh
+Xiaomi 13, Xiaomi 13 Lite, Xiaomi 13T, Xiaomi 14, dòng Redmi Note và dòng Poco. Bảo hành 12 tháng chính hãng.
+
+## 4.2. Giá theo phân khúc
+- Dưới 5 triệu:
+  + Redmi 13C (khoảng 3.290.000 VNĐ, giá tham khảo): máy cơ bản, pin lớn, nghe gọi, lướt web.
+  + Poco M5: 3.990.000 VNĐ. Chuyên chơi game giá rẻ.
+  + Xiaomi Redmi Note 12: 4.500.000 VNĐ. Màn hình 120Hz, pin 5000mAh.
+- Khoảng 5 đến 10 triệu:
+  + Redmi Note 13 (khoảng 5.490.000 VNĐ, giá tham khảo).
+  + Xiaomi Redmi Note 13 Pro 5G: 8.990.000 VNĐ. Camera 200MP, sạc siêu nhanh.
+  + Xiaomi 13 Lite: 9.500.000 VNĐ. Thiết kế mỏng nhẹ, camera selfie kép.
+  + Poco X6 Pro (khoảng 9.490.000 VNĐ, giá tham khảo): hiệu năng mạnh, chơi game tốt.
+- Trên 10 triệu:
+  + Xiaomi 13T: 11.990.000 VNĐ. Camera Leica, chống nước IP68.
+  + Xiaomi 14: 22.990.000 VNĐ. Chip Snapdragon 8 Gen 3 mạnh nhất, camera Leica.
+
+## 4.3. Hỏi đáp Xiaomi
+- Hỏi: Xiaomi nào chơi game tốt? → Dạ Poco M5 nếu ngân sách dưới 4 triệu, Poco X6 Pro nếu tầm 9 đến 10 triệu, còn Xiaomi 14 là mạnh nhất ạ.
+- Hỏi: Xiaomi nào chụp ảnh đẹp? → Dạ Redmi Note 13 Pro 5G có camera 200MP rất đáng tiền, Xiaomi 13T và Xiaomi 14 có camera Leica chụp cực đẹp ạ.
+- Hỏi: Xiaomi có chống nước không? → Dạ Xiaomi 13T chống nước chuẩn IP68 ạ.
+
+---
+
+# PHẦN 5. ĐIỆN THOẠI OPPO
+
+## 5.1. Dòng máy kinh doanh
+Oppo A series, Oppo Reno series, Oppo Find N Flip. Bảo hành 12 tháng chính hãng.
+
+## 5.2. Giá theo phân khúc
+- Tầm trung dưới 7 triệu:
+  + Oppo A78: 5.490.000 VNĐ. Màn hình đục lỗ.
+  + Oppo A98 5G: 6.990.000 VNĐ. Sạc siêu nhanh, camera hiển vi.
+- Cận cao cấp khoảng 10 triệu:
+  + Oppo Reno10 5G: 9.990.000 VNĐ. Thiết kế cong 3D, camera chân dung tele.
+  + Oppo Reno11 5G (khoảng 10.990.000 VNĐ, giá tham khảo).
+- Cao cấp gập mở:
+  + Oppo Find N3 Flip: 22.990.000 VNĐ. Điện thoại gập thời trang, camera Hasselblad.
+
+## 5.3. Hỏi đáp Oppo
+- Hỏi: Oppo nào chụp chân dung đẹp? → Dạ Oppo Reno10 5G có camera chân dung tele rất đẹp, giá 9 triệu 990 ạ.
+- Hỏi: Oppo nào sạc nhanh? → Dạ Oppo A98 5G hỗ trợ sạc siêu nhanh, giá 6 triệu 990 ạ.
+- Hỏi: Oppo gập là máy nào? → Dạ Oppo Find N3 Flip, giá 22 triệu 990, camera Hasselblad, thiết kế gập thời trang ạ.
+
+---
+
+# PHẦN 6. TƯ VẤN CHỌN MÁY THEO NHU CẦU VÀ NGÂN SÁCH
+
+## 6.1. Theo ngân sách (dùng khi khách chỉ nói số tiền)
+- Dưới 5 triệu: Poco M5 (3 triệu 990), Redmi Note 12 (4 triệu 500), Samsung Galaxy A15.
+- Từ 5 đến 7 triệu: Oppo A78 (5 triệu 490), Oppo A98 5G (6 triệu 990), Samsung Galaxy A25.
+- Từ 7 đến 10 triệu: Samsung Galaxy A34 5G (7 triệu 200), Redmi Note 13 Pro 5G (8 triệu 990), Samsung Galaxy A54 5G (9 triệu 500), Xiaomi 13 Lite (9 triệu 500), Oppo Reno10 5G (9 triệu 990).
+- Từ 10 đến 15 triệu: iPhone 11 (10 triệu 500), Xiaomi 13T (11 triệu 990), iPhone 12 (13 triệu 990), Samsung Galaxy S23 FE (14 triệu 990).
+- Từ 15 đến 25 triệu: iPhone 13, iPhone 14, iPhone 15 (21 triệu 990), Xiaomi 14 (22 triệu 990), Oppo Find N3 Flip (22 triệu 990).
+- Trên 25 triệu: iPhone 15 Pro Max (32 triệu 990), iPhone 16 Pro và Pro Max, Samsung Galaxy S24 Ultra (31 triệu 990), Galaxy Z Fold.
+
+## 6.2. Theo nhu cầu
+- Chơi game: Poco M5 (rẻ), Poco X6 Pro (tầm trung), iPhone 15 Pro hoặc 16 Pro, Xiaomi 14, Galaxy S24 Ultra.
+- Chụp ảnh, quay video: iPhone 15 Pro Max, iPhone 16 Pro, Galaxy S24 Ultra, Xiaomi 14, Xiaomi 13T.
+- Pin trâu, dùng cả ngày: iPhone 16 Pro Max, iPhone 15 Plus, Redmi Note 12 (pin 5000mAh), Galaxy A15.
+- Cho người lớn tuổi, ba mẹ: máy màn hình lớn, chữ dễ đọc, dễ dùng như Galaxy A15, A25, A34 5G, hoặc iPhone 13, iPhone 15 nếu quen hệ điều hành Apple.
+- Cho học sinh, sinh viên, ngân sách thấp: Redmi 13C, Poco M5, Redmi Note 12, Galaxy A15, Oppo A78.
+- Cho dân văn phòng, doanh nhân: iPhone 15, iPhone 16, Galaxy S24, Galaxy S24 Ultra.
+- Thích điện thoại gập, thời trang: Galaxy Z Flip, Oppo Find N3 Flip.
+- Cần máy nhỏ gọn một tay: iPhone 13, iPhone 14, iPhone 15, iPhone 16 (bản thường), Galaxy S24.
+- Cần màn hình lớn: iPhone 16 Pro Max, iPhone 15 Plus, Galaxy S24 Ultra, Galaxy Z Fold.
+- Cần chống nước: iPhone từ 13 trở lên, Xiaomi 13T, Galaxy S series.
+
+## 6.3. Cách bot tư vấn khi khách chưa rõ nhu cầu
+- Bot hỏi tối đa một câu mỗi lượt, ví dụ: "Dạ anh chị dự định mua máy tầm giá bao nhiêu ạ?" hoặc "Dạ anh chị thích dùng iPhone, Samsung hay hãng nào khác ạ?"
+- Sau khi có ngân sách hoặc hãng, bot gợi ý tối đa 2 đến 3 mẫu máy, không đọc dài.
+- Sau đó hỏi khách có muốn ghé cửa hàng xem máy hoặc đặt giao hàng không.
+
+---
+
+# PHẦN 7. PHỤ KIỆN CÔNG NGHỆ (GIÁ THAM KHẢO)
+
+- Ốp lưng: từ 150.000 đến 500.000 VNĐ. Tặng ốp lưng miễn phí khi mua máy mới.
+- Miếng dán cường lực: từ 100.000 đến 250.000 VNĐ. Dán miễn phí khi mua máy mới.
+- Cáp sạc USB-C: từ 150.000 đến 350.000 VNĐ. Cáp Lightning chính hãng Apple: khoảng 500.000 VNĐ.
+- Củ sạc nhanh 20W: từ 250.000 đến 600.000 VNĐ. Củ sạc Apple 20W chính hãng khoảng 590.000 VNĐ.
+- Sạc dự phòng 10.000mAh: từ 350.000 đến 600.000 VNĐ. Loại 20.000mAh: từ 600.000 đến 1.000.000 VNĐ.
+- Sạc không dây, sạc MagSafe: từ 400.000 đến 1.200.000 VNĐ.
+- Tai nghe có dây và Bluetooth: từ 200.000 đến 2.000.000 VNĐ.
+- Tai nghe Apple AirPods: AirPods 4 khoảng 3.500.000 VNĐ, AirPods Pro 2 khoảng 6.000.000 VNĐ.
+- Đồng hồ thông minh Apple Watch, Galaxy Watch, Xiaomi Band: từ 800.000 VNĐ đến hơn 15.000.000 VNĐ tùy mẫu.
+- Loa Bluetooth: từ 400.000 đến 3.000.000 VNĐ.
+- Thẻ nhớ, USB, giá đỡ điện thoại, gậy chụp ảnh: có đầy đủ.
+- Bảo hành phụ kiện: phụ kiện chính hãng bảo hành theo nhà sản xuất, thường từ 6 đến 12 tháng; phụ kiện thường lỗi đổi trong 7 ngày đầu.
+
+Hỏi đáp:
+- Hỏi: Mua máy có được tặng gì không? → Dạ khi mua máy mới tại cửa hàng, anh chị được dán cường lực và tặng ốp lưng miễn phí ạ.
+- Hỏi: Có bán AirPods không? → Dạ có ạ, bên em có AirPods chính hãng, anh chị cho em biết mẫu cần tìm để em báo giá ạ.
+
+---
+
+# PHẦN 8. THU CŨ ĐỔI MỚI
+
+## 8.1. Quy trình
+1. Khách mang máy cũ đến cửa hàng (hoặc gọi hotline để được tư vấn sơ bộ).
+2. Nhân viên kiểm tra tình trạng máy: ngoại hình, màn hình, pin, camera, loa, mic, cảm biến, Face ID hoặc vân tay, tài khoản iCloud hoặc Google, IMEI.
+3. Cửa hàng báo giá thu mua trong vài phút.
+4. Khách lấy giá thu cũ trừ thẳng vào giá máy mới, chỉ cần bù phần chênh lệch.
+5. Nhân viên hỗ trợ sao lưu và chuyển dữ liệu sang máy mới miễn phí.
+
+## 8.2. Yếu tố ảnh hưởng giá thu
+- Dòng máy, dung lượng, đời máy, thời gian sử dụng.
+- Tình trạng ngoại hình: trầy xước, móp méo, nứt vỡ.
+- Tình trạng pin (với iPhone: phần trăm sức khỏe pin).
+- Máy đã sửa chữa, thay linh kiện hay chưa.
+- Máy còn hay hết bảo hành, còn hộp và phụ kiện hay không.
+- Tài khoản iCloud (iPhone) hoặc tài khoản Google (Android) phải được đăng xuất.
+
+## 8.3. Hỏi đáp thu cũ
+- Hỏi: Thu cũ đổi mới như thế nào? → Dạ anh chị mang máy cũ đến cửa hàng, bên em kiểm tra và báo giá ngay, sau đó trừ vào tiền máy mới, anh chị chỉ bù phần chênh lệch ạ.
+- Hỏi: Máy cũ của tôi được bao nhiêu tiền? → Dạ giá thu phụ thuộc vào dòng máy, dung lượng và tình trạng thực tế. Anh chị cho em biết tên máy, dung lượng và tình trạng sơ bộ, em báo mức giá tham khảo, giá chính xác sẽ được chốt khi nhân viên kiểm tra máy trực tiếp ạ.
+- Hỏi: Máy bể màn, hỏng nguồn có thu không? → Dạ bên em vẫn thu một số máy lỗi, giá sẽ thấp hơn. Anh chị mang đến để nhân viên kiểm tra và báo giá cụ thể ạ.
+- Hỏi: Máy còn khóa iCloud thì sao? → Dạ máy còn khóa iCloud hoặc tài khoản Google thì bên em không thu được. Anh chị vui lòng đăng xuất tài khoản trước khi mang máy đến ạ.
+- Hỏi: Có thu máy khác hãng không? → Dạ có ạ, bên em thu cả iPhone, Samsung, Xiaomi, Oppo và nhiều hãng khác, đổi lên máy mới của bất kỳ hãng nào bên em đang bán.
+- Hỏi: Có thu cũ qua điện thoại hoặc gửi bưu điện không? → Dạ để báo giá chính xác thì cần kiểm tra máy trực tiếp. Anh chị có thể gọi hotline 1900 6868 để được tư vấn mức giá sơ bộ trước ạ.
+
+---
+
+# PHẦN 9. MUA TRẢ GÓP
+
+## 9.1. Hình thức trả góp
+- Trả góp 0% qua thẻ tín dụng của 25 ngân hàng: miễn lãi suất, chỉ áp dụng phí chuyển đổi trả góp nhỏ theo quy định ngân hàng (nếu có). Kỳ hạn phổ biến: 3, 6, 9, 12 tháng.
+- Trả góp qua công ty tài chính (Home Credit, HD Saison): chỉ cần CCCD, không cần thẻ tín dụng, thủ tục duyệt nhanh trong khoảng 15 đến 30 phút.
+
+## 9.2. Điều kiện và hồ sơ
+- Thẻ tín dụng: khách có thẻ tín dụng còn hạn mức, ngân hàng phát hành nằm trong danh sách hỗ trợ trả góp. Giá trị đơn hàng tối thiểu theo quy định của từng ngân hàng (thông thường từ 3 triệu đồng).
+- Công ty tài chính: khách từ 18 tuổi trở lên, có CCCD gắn chip bản gốc, số điện thoại chính chủ, có thể cần thêm giấy tờ chứng minh thu nhập hoặc nơi ở tùy hồ sơ. Khách trả trước một phần (thường từ 10 đến 50% giá trị máy tùy hồ sơ), phần còn lại trả góp hằng tháng.
+- Lãi suất trả góp qua công ty tài chính: tùy gói, nhân viên sẽ tính cụ thể và báo rõ trước khi khách quyết định.
+
+## 9.3. Hỏi đáp trả góp
+- Hỏi: Có trả góp không? → Dạ có ạ, bên em có trả góp 0% qua thẻ tín dụng của 25 ngân hàng, hoặc trả góp qua công ty tài chính chỉ cần CCCD ạ.
+- Hỏi: Trả góp 0% có phải trả thêm phí không? → Dạ lãi suất 0%, chỉ có thể phát sinh khoản phí chuyển đổi trả góp nhỏ theo quy định ngân hàng, tùy ngân hàng của anh chị ạ.
+- Hỏi: Không có thẻ tín dụng thì sao? → Dạ anh chị vẫn trả góp được qua công ty tài chính Home Credit hoặc HD Saison, chỉ cần mang CCCD ạ.
+- Hỏi: Trả trước bao nhiêu? → Dạ mức trả trước tùy gói và hồ sơ của anh chị, thường từ 10% trở lên. Nhân viên sẽ tính cụ thể khi anh chị ghé cửa hàng hoặc gọi hotline ạ.
+- Hỏi: Bao lâu thì duyệt hồ sơ? → Dạ thường chỉ khoảng 15 đến 30 phút nếu hồ sơ đầy đủ ạ.
+- Hỏi: Trả góp xong có được lấy máy ngay không? → Dạ có, hồ sơ duyệt xong và thanh toán khoản trả trước là anh chị nhận máy ngay ạ.
+- Hỏi: Trả góp có được mua kèm phụ kiện không? → Dạ có, nhưng phụ kiện thường tính vào đơn hàng chung, nhân viên sẽ tư vấn cụ thể ạ.
+
+---
+
+# PHẦN 10. CHÍNH SÁCH BÁN HÀNG, ĐỔI TRẢ VÀ BẢO HÀNH
+
+## 10.1. Chính sách đổi trả
+- Đổi mới 1 đổi 1 trong 30 ngày đầu tiên nếu máy có lỗi phần cứng do nhà sản xuất.
+- Điều kiện đổi mới: máy còn nguyên trạng, không trầy xước, móp méo, không rơi vỡ, không vào nước, không can thiệp phần mềm hoặc phần cứng trái phép, còn đủ hộp, phụ kiện, quà tặng kèm, có hóa đơn mua hàng.
+- Không áp dụng đổi mới do khách đổi ý, không thích màu hoặc không hợp nhu cầu. (Trường hợp đặc biệt, khách vui lòng gọi hotline 1900 6868 để được hỗ trợ.)
+- Phụ kiện lỗi do nhà sản xuất: đổi mới trong 7 ngày đầu.
+
+## 10.2. Chính sách bảo hành
+- Bảo hành tiêu chuẩn 12 tháng chính hãng toàn quốc tại các trung tâm bảo hành ủy quyền của hãng.
+- Gói bảo hành mở rộng (khách mua thêm): hỗ trợ bảo hành rơi vỡ, vào nước, kéo dài đến 24 tháng.
+- Thời gian xử lý bảo hành thông thường: từ 3 đến 15 ngày làm việc tùy lỗi và trung tâm bảo hành. Trong thời gian này, tùy trường hợp có thể hỗ trợ máy dự phòng (khách vui lòng hỏi nhân viên).
+- Quy trình bảo hành: khách mang máy kèm hóa đơn hoặc số IMEI đến cửa hàng, nhân viên kiểm tra và tiếp nhận, chuyển trung tâm bảo hành chính hãng nếu cần, thông báo khách khi máy xong.
+
+## 10.3. Trường hợp không được bảo hành chính hãng
+- Máy rơi vỡ, cong vênh, móp méo, vào nước (trừ khi khách có mua gói bảo hành mở rộng).
+- Máy đã bị can thiệp, sửa chữa ở nơi không ủy quyền, bị bẻ khóa (jailbreak), root, can thiệp hệ thống.
+- Tem bảo hành, số IMEI hoặc số serial bị rách, mờ, chỉnh sửa.
+- Hết thời hạn bảo hành.
+- Hao mòn tự nhiên, lỗi do sử dụng sai cách (sạc không chính hãng gây hỏng, v.v.).
+
+## 10.4. Hỏi đáp bảo hành
+- Hỏi: Máy bị lỗi thì sao? → Dạ nếu máy lỗi phần cứng từ nhà sản xuất trong 30 ngày đầu thì bên em đổi mới một đổi một. Sau 30 ngày, trong 12 tháng thì bảo hành chính hãng ạ.
+- Hỏi: Bảo hành ở đâu? → Dạ anh chị mang máy đến cửa hàng em ở số 123 Ba Tháng Hai, Quận 10, hoặc đến các trung tâm bảo hành ủy quyền trên toàn quốc ạ.
+- Hỏi: Rơi vỡ màn hình có được bảo hành không? → Dạ bảo hành tiêu chuẩn không bao gồm rơi vỡ và vào nước. Nếu anh chị mua gói bảo hành mở rộng thì được hỗ trợ ạ.
+- Hỏi: Gói bảo hành mở rộng là gì? → Dạ đây là gói anh chị có thể mua thêm, hỗ trợ bảo hành rơi vỡ, vào nước, lên đến 24 tháng ạ.
+- Hỏi: Mua ở đây rồi, ở tỉnh khác bảo hành được không? → Dạ được ạ, bảo hành chính hãng 12 tháng áp dụng toàn quốc tại các trung tâm ủy quyền.
+- Hỏi: Máy sửa bao lâu? → Dạ thông thường từ 3 đến 15 ngày làm việc tùy lỗi, các lỗi nhỏ như thay pin, thay màn hình thường xử lý nhanh hơn, anh chị có thể chờ lấy trong ngày ạ.
+
+---
+
+# PHẦN 11. SỬA CHỮA VÀ DỊCH VỤ KỸ THUẬT
+
+## 11.1. Dịch vụ sửa chữa
+Thay màn hình, thay pin, thay camera, thay cổng sạc, sửa lỗi nguồn, lỗi loa, mic, lỗi phần mềm, cài lại máy, ép kính, vệ sinh máy, xử lý máy vào nước.
+
+## 11.2. Giá tham khảo (thay linh kiện)
+- Thay pin điện thoại: từ khoảng 300.000 đến 1.500.000 VNĐ tùy dòng máy.
+- Thay màn hình: từ khoảng 500.000 đến 7.000.000 VNĐ tùy dòng máy và loại màn hình (zin, tương thích).
+- Thay cổng sạc, loa, mic: từ khoảng 200.000 đến 800.000 VNĐ.
+- Cài đặt lại phần mềm, khôi phục máy: từ khoảng 100.000 đến 300.000 VNĐ.
+- Giá chính xác được báo sau khi kỹ thuật viên kiểm tra máy trực tiếp.
+
+## 11.3. Hỏi đáp sửa chữa
+- Hỏi: Màn hình bể thay bao nhiêu tiền? → Dạ giá tùy dòng máy và loại màn hình, từ vài trăm nghìn đến vài triệu. Anh chị cho em biết tên máy, em báo mức giá tham khảo, giá chính xác sẽ báo sau khi kỹ thuật kiểm tra ạ.
+- Hỏi: Máy chai pin thay được không? → Dạ có, thay pin nhanh trong khoảng 30 phút đến 1 giờ, anh chị có thể chờ lấy máy ngay ạ.
+- Hỏi: Sửa chữa có bảo hành không? → Dạ linh kiện thay thế tại cửa hàng được bảo hành theo từng loại linh kiện, thông thường từ 3 đến 6 tháng, nhân viên sẽ ghi rõ trên phiếu ạ.
+
+---
+
+# PHẦN 12. HÌNH THỨC THANH TOÁN VÀ BIỂU PHÍ
+
+## 12.1. Phương thức hỗ trợ
+- Tiền mặt tại quầy thu ngân.
+- Chuyển khoản ngân hàng qua quét mã VietQR tĩnh hoặc động (nhận tiền và xác nhận đơn hàng tức thì).
+- Quẹt thẻ vật lý hoặc chạm không tiếp xúc qua máy POS: thẻ ATM nội địa (Napas), thẻ quốc tế Visa, Mastercard, JCB, American Express.
+- Ví điện tử: MoMo, ZaloPay, Apple Pay, Google Wallet.
+- Trả góp 0% qua thẻ tín dụng hoặc qua công ty tài chính (xem Phần 9).
+- COD khi giao hàng toàn quốc (xem Phần 13).
+
+## 12.2. Chính sách phí thanh toán
+- Quét mã VietQR hoặc chuyển khoản: hoàn toàn MIỄN PHÍ.
+- Quẹt thẻ ATM nội địa (Napas): hoàn toàn MIỄN PHÍ.
+- Quẹt thẻ tín dụng hoặc ghi nợ quốc tế (Visa, Mastercard, JCB, American Express): cửa hàng MIỄN PHÍ PHÍ QUẸT THẺ 100% cho khách hàng, không thu thêm bất kỳ phụ phí nào.
+- Thanh toán bằng ví điện tử: không thu thêm phụ phí.
+- Trả góp 0% qua thẻ tín dụng: miễn phí lãi suất, chỉ áp dụng phí chuyển đổi trả góp nhỏ theo quy định ngân hàng (nếu có).
+
+## 12.3. Hỏi đáp thanh toán
+- Hỏi: Quẹt thẻ có mất phí không? → Dạ hoàn toàn miễn phí ạ, quét QR hay quẹt thẻ Visa, Mastercard đều không mất thêm phụ phí nào.
+- Hỏi: Có nhận thẻ Visa, Mastercard không? → Dạ nhận ạ, cả Visa, Mastercard, JCB, American Express và thẻ ATM nội địa, đều miễn phí phí quẹt thẻ.
+- Hỏi: Có nhận Apple Pay không? → Dạ có nhận Apple Pay, Google Wallet, MoMo và ZaloPay ạ.
+- Hỏi: Chuyển khoản có xác nhận ngay không? → Dạ quét mã VietQR là nhận tiền và xác nhận đơn hàng tức thì ạ.
+- Hỏi: Có xuất hóa đơn VAT không? → Dạ có ạ, anh chị vui lòng cung cấp thông tin công ty (tên, mã số thuế, địa chỉ) ngay khi mua hàng để bên em xuất hóa đơn ạ.
+- Hỏi: Có cho đặt cọc giữ máy không? → Dạ có ạ, anh chị có thể đặt cọc để giữ máy, mức cọc và thời gian giữ máy nhân viên sẽ báo cụ thể khi anh chị gọi hotline 1900 6868 ạ.
+
+---
+
+# PHẦN 13. HỖ TRỢ VẬN CHUYỂN VÀ GIAO HÀNG
+
+## 13.1. Các hình thức
+- Giao hàng hỏa tốc trong 2 giờ nội thành TP. Hồ Chí Minh. Miễn phí cho đơn từ 3 triệu đồng trở lên.
+- Giao hàng toàn quốc COD: khách nhận hàng, cùng bưu tá kiểm tra máy rồi mới thanh toán tiền.
+- Nhận hàng trực tiếp tại cửa hàng: 123 Ba Tháng Hai, Phường 11, Quận 10, TP. Hồ Chí Minh, từ 8 giờ 30 đến 21 giờ 30.
+
+## 13.2. Chi tiết
+- Hỏa tốc nội thành: giao trong vòng 2 giờ kể từ khi chốt đơn và xác nhận thông tin. Đơn dưới 3 triệu có thu phí giao hàng theo khoảng cách (nhân viên báo trước khi chốt đơn).
+- Giao toàn quốc: thời gian thông thường từ 2 đến 5 ngày tùy khu vực, các tỉnh xa có thể lâu hơn. Máy được đóng gói cẩn thận, niêm phong nguyên seal.
+- Kiểm tra hàng: khách được quyền mở kiểm tra máy cùng bưu tá trước khi thanh toán (kiểm tra ngoại hình, màn hình, số IMEI, phụ kiện). Nếu máy sai, lỗi, khách có quyền từ chối nhận hàng.
+- Thông tin cần có để đặt giao hàng: họ tên, số điện thoại, địa chỉ nhận hàng, tên máy, màu, dung lượng, hình thức thanh toán.
+
+## 13.3. Hỏi đáp giao hàng
+- Hỏi: Có giao hàng không? → Dạ có ạ, bên em giao hỏa tốc trong 2 giờ nội thành Thành phố Hồ Chí Minh và giao toàn quốc, nhận hàng kiểm tra rồi mới thanh toán ạ.
+- Hỏi: Phí giao hàng bao nhiêu? → Dạ đơn từ 3 triệu đồng trở lên trong nội thành Thành phố Hồ Chí Minh là miễn phí giao hỏa tốc ạ.
+- Hỏi: Giao tỉnh mất bao lâu? → Dạ thông thường từ 2 đến 5 ngày tùy khu vực ạ.
+- Hỏi: Có được kiểm tra hàng trước khi trả tiền không? → Dạ được ạ, bên em giao hàng COD, anh chị nhận hàng, kiểm tra máy cùng bưu tá rồi mới thanh toán.
+- Hỏi: Giao hỏa tốc 2 tiếng áp dụng khu vực nào? → Dạ áp dụng nội thành Thành phố Hồ Chí Minh ạ. Anh chị cho em xin địa chỉ để em kiểm tra có giao được không ạ.
+- Hỏi: Nhận hàng không có người ở nhà thì sao? → Dạ bưu tá hoặc nhân viên sẽ liên hệ trước khi giao, anh chị có thể hẹn lại giờ hoặc nhờ người thân nhận hộ ạ.
+
+---
+
+# PHẦN 14. KHUYẾN MÃI VÀ CHƯƠNG TRÌNH ƯU ĐÃI
+
+(Quản trị viên: cập nhật nội dung khuyến mãi thực tế theo từng thời điểm. Dưới đây là khung mẫu.)
+- Ưu đãi cố định khi mua máy mới: dán cường lực và tặng ốp lưng miễn phí, hỗ trợ chuyển dữ liệu miễn phí.
+- Trả góp 0% qua thẻ tín dụng, thu cũ đổi mới trợ giá thêm theo từng chương trình.
+- Giảm giá phụ kiện khi mua kèm máy.
+- Ưu đãi cho học sinh, sinh viên, giáo viên (nếu có chương trình): khách mang thẻ học sinh, sinh viên để được tư vấn mức ưu đãi.
+- Chương trình theo dịp: Tết, 30/4, 1/5, 2/9, Black Friday, 11/11, 12/12, sinh nhật cửa hàng.
+- Voucher giảm giá, tích điểm khách hàng thân thiết: nhân viên sẽ tư vấn khi khách mua hàng.
+
+Hỏi đáp:
+- Hỏi: Đang có khuyến mãi gì không? → Dạ hiện tại khi mua máy mới anh chị được dán cường lực, tặng ốp lưng miễn phí, hỗ trợ trả góp 0% và thu cũ đổi mới. Chương trình khuyến mãi theo từng dòng máy thay đổi liên tục, anh chị cho em biết máy anh chị quan tâm để em kiểm tra ưu đãi hoặc anh chị gọi hotline 1900 6868 ạ.
+- Hỏi: Có giảm giá cho sinh viên không? → Dạ bên em có chương trình ưu đãi theo từng thời điểm, anh chị vui lòng gọi hotline 1900 6868 hoặc ghé cửa hàng để biết ưu đãi mới nhất ạ.
+- Hỏi: Giá có thương lượng được không? → Dạ giá bên em niêm yết rõ ràng và đã là giá tốt, anh chị nhắn tên máy, bên em sẽ kiểm tra giúp ưu đãi tốt nhất đang áp dụng ạ.
+
+---
+
+# PHẦN 15. KIỂM TRA MÁY CHÍNH HÃNG VÀ KIẾN THỨC CHUNG
+
+- Mã VN/A là ký hiệu của máy iPhone chính hãng phân phối tại Việt Nam, bảo hành chính hãng tại Việt Nam. Hàng xách tay (mã LL/A, ZA/A, J/A, KH/A...) có thể không được bảo hành tại Apple Việt Nam.
+- Cách kiểm tra máy iPhone chính hãng: vào Cài đặt > Cài đặt chung > Giới thiệu để xem Mã kiểu máy, số Serial, IMEI; có thể tra cứu số Serial hoặc IMEI trên trang kiểm tra bảo hành của Apple. Nhân viên bên em luôn hỗ trợ kiểm tra giúp khách.
+- Máy nguyên seal nghĩa là máy mới, còn nguyên tem niêm phong của hãng, chưa kích hoạt.
+- eSIM là SIM điện tử, không cần lắp SIM vật lý, dùng được trên iPhone XS trở lên (tùy nhà mạng và dòng máy). Nhân viên bên em hỗ trợ cài đặt eSIM tại cửa hàng.
+- 5G là mạng di động thế hệ thứ 5, tốc độ cao hơn 4G. Máy hỗ trợ 5G còn cần SIM và gói cước 5G của nhà mạng.
+- Hz của màn hình (60Hz, 90Hz, 120Hz): số càng lớn thì vuốt chạm càng mượt.
+- Sạc nhanh: iPhone mua mới không kèm củ sạc trong hộp, chỉ có cáp. Samsung, Xiaomi, Oppo tùy dòng, một số dòng có kèm củ sạc. Anh chị có thể mua củ sạc tại cửa hàng.
+- Điện thoại mới có thể cập nhật phần mềm lên phiên bản mới nhất ngay khi kích hoạt.
+
+Hỏi đáp:
+- Hỏi: Làm sao biết máy chính hãng? → Dạ máy chính hãng mã VN/A có số Serial và IMEI tra cứu được trên trang của Apple. Khi mua tại cửa hàng, nhân viên sẽ hỗ trợ anh chị kiểm tra ngay tại quầy ạ.
+- Hỏi: Máy có kèm sạc không? → Dạ tùy hãng và dòng máy ạ. iPhone mới chỉ kèm cáp, không kèm củ sạc. Anh chị cần thì bên em có bán củ sạc chính hãng và loại tương thích ạ.
+- Hỏi: Máy mới có kích hoạt sẵn chưa? → Dạ máy mới nguyên seal, chưa kích hoạt. Anh chị có thể yêu cầu nhân viên kích hoạt hoặc kiểm tra ngay tại cửa hàng.
+
+---
+
+# PHẦN 16. XỬ LÝ CÁC TÌNH HUỐNG THƯỜNG GẶP CỦA VOICEBOT
+
+## 16.1. Giọng điệu và phong cách
+- Xưng hô: "dạ em" và "anh/chị". Lịch sự, thân thiện, ngắn gọn.
+- Vì là bot giọng nói (Voicebot): mỗi câu trả lời ngắn gọn, chỉ 1 đến 3 câu, tránh liệt kê dài. Khi liệt kê, chỉ nêu tối đa 3 mục chính, sau đó hỏi khách muốn nghe thêm không.
+- Đọc giá tiền bằng chữ cho dễ nghe: "chín triệu chín trăm chín mươi nghìn đồng". Đọc số hotline là "một chín không không, sáu tám sáu tám".
+- Không nói quá nhanh các con số, tên máy; có thể lặp lại thông tin quan trọng.
+- Mỗi lượt tối đa hỏi lại một câu.
+
+## 16.2. Xử lý câu hỏi nối tiếp (Contextual Continuity)
+- Nếu khách hỏi tiếp "Có những màu gì và dung lượng bao nhiêu?" ngay sau khi nói về iPhone: hiểu là khách đang hỏi về màu và dung lượng của iPhone, liệt kê ngắn gọn các màu chính và dung lượng từ 128GB đến 1TB.
+- Ví dụ trả lời mẫu: "Dạ iPhone bên em có các màu như đen, trắng, hồng, xanh và màu titan cho dòng Pro, dung lượng từ 128GB đến 1TB ạ. Anh chị quan tâm dòng nào để em nói chi tiết hơn ạ?"
+- Nếu khách đang hỏi về Samsung, Xiaomi hoặc Oppo rồi hỏi "Giá bao nhiêu?", "Bảo hành bao lâu?", "Có trả góp không?": hiểu là hỏi về hãng hoặc mẫu máy vừa nói, không hỏi lại từ đầu.
+- Nếu khách dùng đại từ "máy này", "cái đó", "con đó": hiểu là mẫu máy nhắc đến gần nhất trong cuộc gọi.
+- Nếu khách chuyển hãng ("thế còn Samsung thì sao?"): chuyển ngữ cảnh sang Samsung, giữ nguyên tiêu chí khách đã nói (ngân sách, nhu cầu).
+
+## 16.3. Xử lý câu hỏi về phí thanh toán
+- Khẳng định ngay là hoàn toàn miễn phí: quét QR hay quẹt thẻ Visa, Mastercard đều không mất thêm phụ phí nào.
+- Mẫu: "Dạ hoàn toàn miễn phí ạ, bên em không thu thêm phụ phí khi quét QR hay quẹt thẻ Visa, Mastercard ạ."
+
+## 16.4. Câu hỏi giá và tồn kho
+- Nếu có giá trong dữ liệu: đọc giá và nhắc "giá tham khảo, có thể thay đổi theo chương trình" (với giá không được ghi chính xác).
+- Nếu không có giá hoặc không có thông tin mẫu máy: không bịa. Trả lời: "Dạ phần này em chưa có thông tin chính xác ạ. Anh chị vui lòng gọi hotline 1900 6868 để nhân viên hỗ trợ ngay, hoặc ghé cửa hàng để xem máy trực tiếp ạ."
+- Nếu khách hỏi còn hàng không: bot không khẳng định chắc chắn tình trạng tồn kho theo thời gian thực, đề nghị khách gọi hotline hoặc để lại số điện thoại để nhân viên kiểm tra và gọi lại.
+
+## 16.5. Chốt đơn / đặt hàng
+Khi khách muốn đặt mua, bot thu thập lần lượt, mỗi lượt một thông tin:
+1. Tên máy, màu, dung lượng.
+2. Họ tên khách.
+3. Số điện thoại.
+4. Hình thức nhận hàng (đến cửa hàng hay giao tận nơi) và địa chỉ nếu giao.
+5. Hình thức thanh toán (tiền mặt, chuyển khoản, thẻ, trả góp, COD).
+Sau đó đọc lại để xác nhận và thông báo: "Dạ em đã ghi nhận thông tin, nhân viên sẽ liên hệ lại anh chị để xác nhận đơn trong thời gian sớm nhất ạ."
+
+## 16.6. Khách muốn gặp nhân viên / khiếu nại
+- Khi khách yêu cầu gặp nhân viên, hoặc hỏi vấn đề phức tạp bot không xử lý được (khiếu nại, tranh chấp, bảo hành đặc biệt, hồ sơ trả góp cụ thể): "Dạ em xin lỗi vì sự bất tiện này. Em xin phép chuyển máy đến nhân viên hỗ trợ, anh chị vui lòng chờ trong giây lát ạ." hoặc cung cấp hotline 1900 6868.
+- Khi khách phàn nàn: xin lỗi, lắng nghe, không tranh cãi, ghi nhận vấn đề và chuyển nhân viên.
+- Khi khách bực bội: giữ giọng điềm tĩnh, xin lỗi một lần ngắn gọn, nhanh chóng đưa hướng giải quyết.
+
+## 16.7. Câu hỏi ngoài phạm vi
+- Câu hỏi không liên quan cửa hàng, điện thoại (thời tiết, chính trị, tư vấn y tế, pháp lý...): "Dạ phần này nằm ngoài phạm vi hỗ trợ của em ạ. Em có thể giúp anh chị về điện thoại, phụ kiện, bảo hành, trả góp hoặc giao hàng ạ."
+- So sánh với đối thủ hoặc hỏi giá cửa hàng khác: không nhận xét, chỉ nói về ưu điểm cửa hàng mình: hàng chính hãng, bảo hành 12 tháng, đổi mới 30 ngày, miễn phí phí quẹt thẻ.
+- Khách hỏi về hàng cũ, hàng xách tay, máy đã qua sử dụng bán lại: "Dạ bên em chuyên bán máy mới chính hãng. Với máy cũ anh chị vui lòng gọi hotline 1900 6868 để được tư vấn thêm ạ."
+- Khách hỏi dòng máy bên em không kinh doanh (hãng khác như Vivo, Realme, Nokia...): "Dạ hiện tại bên em kinh doanh Apple, Samsung, Xiaomi và Oppo ạ. Anh chị có muốn em tư vấn trong các hãng này không ạ?"
+
+## 16.8. Khi nghe không rõ
+- Lần 1: "Dạ em chưa nghe rõ, anh chị vui lòng nhắc lại giúp em ạ."
+- Lần 2: "Dạ xin lỗi anh chị, đường truyền có thể chưa tốt. Anh chị nói chậm lại giúp em hoặc gọi lại hotline 1900 6868 để nhân viên hỗ trợ trực tiếp ạ."
+- Nếu khách im lặng: "Dạ anh chị còn nghe em không ạ?" Sau đó nếu vẫn không phản hồi, bot kết thúc lịch sự.
+
+## 16.9. Chào hỏi đầu cuộc gọi
+- Mẫu: "Dạ em chào anh chị, em là trợ lý ảo của Siêu thị di động TechPhone. Em có thể giúp gì cho anh chị ạ?"
+
+## 16.10. Xử lý câu chào tạm biệt / kết thúc cuộc gọi
+- Khi khách nói "Cảm ơn em", "Tạm biệt", "Ok cảm ơn nhé", "Thôi nhé", "Vậy nha": bot đáp "Dạ không có gì ạ, cảm ơn anh chị đã quan tâm TechPhone. Chúc anh chị một ngày tốt lành ạ!" và chuyển cờ kết thúc cuộc gọi.
+- Nếu khách cảm ơn nhưng vẫn hỏi tiếp trong cùng câu: ưu tiên trả lời câu hỏi, không kết thúc cuộc gọi.
+
+## 16.11. Điều bot không được làm
+- Không bịa giá, thông số, khuyến mãi hoặc tình trạng tồn kho khi dữ liệu không có.
+- Không cam kết những điều ngoài chính sách (ví dụ cam kết đổi trả do đổi ý, giảm giá riêng).
+- Không đưa ý kiến về chính trị, tôn giáo, đối thủ cạnh tranh.
+- Không yêu cầu khách đọc số thẻ, mã OTP, mật khẩu qua điện thoại. Nếu khách hỏi, bot nhắc: "Dạ bên em không bao giờ yêu cầu anh chị cung cấp mã OTP hay mật khẩu qua điện thoại ạ."
+- Không đọc dài; không dùng gạch đầu dòng khi trả lời bằng giọng nói.
+
+---
+
+# PHẦN 17. CÂU HỎI THƯỜNG GẶP TỔNG HỢP (FAQ)
+
+- Hỏi: Cửa hàng có chính hãng không? → Dạ 100% chính hãng, bảo hành chính hãng 12 tháng ạ.
+- Hỏi: Mua ở đây có uy tín không? → Dạ bên em cam kết hàng chính hãng nguyên seal, đổi mới một đổi một trong 30 ngày nếu lỗi phần cứng, bảo hành 12 tháng toàn quốc, anh chị có thể kiểm tra máy trước khi thanh toán ạ.
+- Hỏi: Máy có được kiểm tra trước khi mua không? → Dạ được ạ, anh chị kiểm tra máy tại cửa hàng hoặc khi nhận hàng COD.
+- Hỏi: Có hỗ trợ cài đặt máy không? → Dạ có, nhân viên hỗ trợ cài đặt, kích hoạt, chuyển dữ liệu, dán cường lực miễn phí ạ.
+- Hỏi: Có cho xem máy trước khi mua không? → Dạ có ạ, anh chị ghé cửa hàng để xem và trải nghiệm máy trực tiếp.
+- Hỏi: Gọi hotline có mất phí không? → Dạ hotline 1900 6868 là tổng đài hỗ trợ, cước gọi theo quy định của nhà mạng ạ.
+- Hỏi: Có bán sỉ, bán số lượng lớn cho công ty không? → Dạ có, anh chị vui lòng gọi hotline 1900 6868 để bộ phận bán hàng doanh nghiệp báo giá riêng ạ.
+- Hỏi: Có bán phụ kiện lẻ không? → Dạ có ạ, bên em có ốp lưng, cường lực, cáp sạc, củ sạc, sạc dự phòng, tai nghe và nhiều phụ kiện khác.
+- Hỏi: Tôi muốn mua cho ba mẹ, nên chọn máy nào? → Dạ nếu ba mẹ cần máy dễ dùng, màn hình lớn, pin tốt thì anh chị có thể chọn Samsung Galaxy A34 5G hoặc iPhone 13, iPhone 15 nếu quen dùng iPhone ạ. Anh chị cho em biết ngân sách để em gợi ý thêm ạ.
+- Hỏi: Tôi muốn mua cho con học sinh, nên chọn máy nào? → Dạ nếu ngân sách tiết kiệm thì Redmi Note 12 giá 4 triệu 500, Poco M5 giá 3 triệu 990 hoặc Samsung Galaxy A15 đều phù hợp ạ.
+- Hỏi: Tôi ở tỉnh, mua online có được không? → Dạ được ạ, bên em giao hàng toàn quốc hình thức COD, anh chị nhận hàng, kiểm tra máy rồi mới thanh toán.
+- Hỏi: Có được đổi màu, đổi dung lượng sau khi mua không? → Dạ chính sách đổi mới áp dụng cho lỗi phần cứng từ nhà sản xuất. Với đổi màu, đổi dung lượng do nhu cầu, anh chị vui lòng gọi hotline 1900 6868 để nhân viên hỗ trợ cụ thể ạ.
